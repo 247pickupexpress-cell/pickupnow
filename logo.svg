@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="36" viewBox="0 0 600 120" role="img" aria-label="Pickup Express">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#f6e27a"/><stop offset="50%" stop-color="#d4af37"/><stop offset="100%" stop-color="#9b7d20"/>
+  </linearGradient></defs>
+  <rect width="600" height="120" rx="18" ry="18" fill="#0b0f14"/>
+  <text x="50" y="78" font-family="Georgia,serif" font-size="58" fill="url(#g)">Pickup</text>
+  <text x="300" y="78" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="54" fill="#fff">Express</text>
+</svg>
